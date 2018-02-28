@@ -4,7 +4,7 @@ Welcome to the SoundTown wiki!
 
 SoundTown Live
 
-* MVP List
+* [MVP List](https://github.com/mcgannco/SoundTown/wiki/MVP-List)
 * Database Schema
 * Routes
 * Sample State
