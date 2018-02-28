@@ -8,4 +8,4 @@ SoundTown Live
 * [Database Schema](https://github.com/mcgannco/SoundTown/wiki/Database-Schema)
 * [Routes](https://github.com/mcgannco/SoundTown/wiki/Routes)
 * [Sample State](https://github.com/mcgannco/SoundTown/wiki/Sample-State)* Component Hierarchy
-* Wireframes
+* [Wireframes](https://github.com/mcgannco/SoundTown/wiki/Wireframes)
