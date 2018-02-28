@@ -5,7 +5,8 @@ Welcome to the SoundTown wiki!
 SoundTown Live
 
 * MVP List
-* Component Hierarchy with Wireframes
-* Sample State
+* Database Schema
 * Routes
-* Schema
+* Sample State
+* Component Hierarchy
+* Wireframes
