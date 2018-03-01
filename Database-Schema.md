@@ -20,5 +20,6 @@
 * id
 * userid
 * songid
+* body
 * created at
 * updated at
