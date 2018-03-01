@@ -19,5 +19,6 @@
 # Comments
 * id
 * userid
+* songid
 * created at
 * updated at
