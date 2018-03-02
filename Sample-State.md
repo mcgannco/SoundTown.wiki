@@ -35,8 +35,20 @@ entities: {
    userName: "bestUser909",
    imgUrl: "http://maxpixel.com/user/jpg"
   }
- },
-
-
+ }
+},
+ui: {
+ loading: true/false
+},
+errors: {
+ login: ["Incorrect username/password combination"],
+},
+session: {
+ currentUser: {
+  id: 57,
+  userName: "coolUser"
+  imgUrl: "http://maxpixel.com/user/jpg"
+ }
 }
+
 ```
