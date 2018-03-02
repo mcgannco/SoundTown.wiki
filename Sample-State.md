@@ -1,4 +1,3 @@
-[Sample State](https://drive.google.com/open?id=1H5CQlxgaqtRWlgLO91tY4M2aa_LBZiab)
 
 ```javascript
 entities: {
