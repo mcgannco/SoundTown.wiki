@@ -10,5 +10,7 @@
 ![](https://github.com/mcgannco/SoundTown/blob/master/WireFrames/WireFrames/Screen%20Shot%202018-03-01%20at%209.03.26%20PM.png?raw=true)
 
 ## Song Profile
+![](https://github.com/mcgannco/SoundTown/blob/master/WireFrames/WireFrames/Screen%20Shot%202018-03-01%20at%209.04.13%20PM.png?raw=true)
 
 ## User Profile
+![](https://github.com/mcgannco/SoundTown/blob/master/WireFrames/WireFrames/Screen%20Shot%202018-03-01%20at%209.04.48%20PM.png?raw=true)
