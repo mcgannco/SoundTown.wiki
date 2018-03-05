@@ -11,8 +11,8 @@
 
 ### API Endpoints
 **users**
-* GET /api/users - returns the user information for the User Search feature
-* POST /api/users - sign up
+* GET /search - returns the user information for the User Search feature
+* POST /signup - sign up
 
 **songs**
 * GET /api/songs - returns relevant songs (filtered by data/params)
