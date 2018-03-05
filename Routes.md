@@ -20,4 +20,4 @@
 
 **comments**
 * POST /api/comments - comment on a song
-* DELETE /api/comments - delete comment for a song
+* DELETE /api/comments/:id - delete comment for a song
